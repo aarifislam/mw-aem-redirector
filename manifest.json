@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "MW AEM Redirector",
+  "version": "1.0.2",
+  "description": "Redirects old Moveworks AEM Cloud Manager hosts (p76052) to the new program (p190212) during the migration window.",
+  "permissions": [
+    "declarativeNetRequestWithHostAccess",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.adobeaemcloud.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "MW AEM Redirector — click to toggle"
+  },
+  "options_page": "options.html",
+  "commands": {
+    "toggle-enabled": {
+      "suggested_key": {
+        "default": "Alt+Shift+R",
+        "mac": "Alt+Shift+R"
+      },
+      "description": "Toggle MW AEM Redirector on/off"
+    },
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+M",
+        "mac": "Alt+Shift+M"
+      },
+      "description": "Open MW AEM Redirector popup"
+    }
+  }
+}

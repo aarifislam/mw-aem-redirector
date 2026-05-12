@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="options.css" />
+    <title>MW AEM Redirector — Options</title>
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>MW AEM Redirector</h1>
+        <p class="subtitle">Edit the old → new AEM host mapping table. Changes apply immediately.</p>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="enabledToggle" />
+        <span class="slider"></span>
+        <span class="label-text" id="toggleLabel">Enabled</span>
+      </label>
+    </header>
+
+    <main>
+      <section class="toolbar">
+        <button id="addRow" type="button" class="primary">Add mapping</button>
+        <button id="resetDefaults" type="button">Reset to defaults</button>
+        <span class="status" id="status"></span>
+      </section>
+
+      <table class="mappings" id="mappingsTable">
+        <thead>
+          <tr>
+            <th style="width: 80px">Env</th>
+            <th style="width: 100px">Surface</th>
+            <th>Old host (without .adobeaemcloud.com)</th>
+            <th>New host (without .adobeaemcloud.com)</th>
+            <th style="width: 60px"></th>
+          </tr>
+        </thead>
+        <tbody id="mappingsBody"></tbody>
+      </table>
+
+      <section class="help">
+        <h2>Tips</h2>
+        <ul>
+          <li>Enter the host prefix only — e.g. <code>author-p190212-e2010198</code>. The extension adds <code>.adobeaemcloud.com</code> automatically.</li>
+          <li>Only top-level navigation (frames) is redirected. APIs, images, and other sub-resources are left alone to avoid breakage during the migration window.</li>
+          <li>Disable the extension when you need to compare old vs new instances side by side.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="options.js"></script>
+  </body>
+</html>

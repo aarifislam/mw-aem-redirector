@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>MW AEM Redirector</title>
+    <script src="popup.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>MW AEM Redirector</h1>
+      <p class="subtitle">Old p76052 → new p190212</p>
+    </header>
+
+    <main>
+      <label class="toggle">
+        <input type="checkbox" id="enabledToggle" checked />
+        <span class="slider"></span>
+        <span class="label-text" id="toggleLabel">Enabled</span>
+      </label>
+
+      <p class="status" id="status">9 mappings active</p>
+
+      <div class="error-banner" id="errorBanner" hidden>
+        <strong>Last error</strong>
+        <span id="errorStage"></span>
+        <pre id="errorMessage"></pre>
+      </div>
+
+      <ul class="mapping-list" id="mappingList">
+        <li><span class="label">dev / author</span><span class="hosts">author-p76052-e658870 → author-p190212-e2010198</span></li>
+        <li><span class="label">dev / publish</span><span class="hosts">publish-p76052-e658870 → publish-p190212-e2010198</span></li>
+        <li><span class="label">dev / preview</span><span class="hosts">preview-p76052-e658870 → preview-p190212-e2010198</span></li>
+        <li><span class="label">stage / author</span><span class="hosts">author-p76052-e741973 → author-p190212-e2010409</span></li>
+        <li><span class="label">stage / publish</span><span class="hosts">publish-p76052-e741973 → publish-p190212-e2010409</span></li>
+        <li><span class="label">stage / preview</span><span class="hosts">preview-p76052-e741973 → preview-p190212-e2010409</span></li>
+        <li><span class="label">prod / author</span><span class="hosts">author-p76052-e741972 → author-p190212-e2010199</span></li>
+        <li><span class="label">prod / publish</span><span class="hosts">publish-p76052-e741972 → publish-p190212-e2010199</span></li>
+        <li><span class="label">prod / preview</span><span class="hosts">preview-p76052-e741972 → preview-p190212-e2010199</span></li>
+      </ul>
+    </main>
+
+    <footer>
+      <button id="openOptions" type="button">Edit mappings</button>
+    </footer>
+  </body>
+</html>
